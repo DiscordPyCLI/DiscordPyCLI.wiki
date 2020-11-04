@@ -8,6 +8,8 @@ The main bot file is where the bot variable or class resides, and in most cases 
 
 DiscordPyCLI will use this function to launch bots and monitor the newly instantiated process. It will also automatically ensure imports have been added to the system path and enable the GUI to suspend the process running process later on. As it uses `asyncio` to start these processes, the console will not be blocked and can be used the spin-up the embedded webserver.
 
+**Note:** Extensions should not be loaded by this file anymore, as the CLI will handle this for you.
+
 # Package File
 
 The `bot.yaml` package file is another component inspired by Node.js `package.json` and will contain information such as the path to the main bot file, as well as extensions that need to be loaded, see more below. As it contains all the necessary meta-information about the bot and its folder structure it will allow the CLI to launch the process as well as setup additional boilerplate using the commands baked within.
